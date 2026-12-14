@@ -4,7 +4,7 @@
 
 ## Project Overview
 
-This project documents a hands-on Microsoft Entra ID lab. I created a cloud tenant for Qorvane Consulting, a fictional professional services firm invented for this project, and administered it in the role of IT Administrator.
+This project documents a hands-on Microsoft Entra ID lab. I created a cloud tenant for Qorvane Consulting, a model professional services firm created for this project, and administered it in the role of IT Administrator.
 
 The lab covers the core identity work an administrator performs: provisioning users and groups, assigning licences, enforcing multifactor authentication (MFA) with a Conditional Access policy I designed, and running a complete joiner and leaver cycle.
 
